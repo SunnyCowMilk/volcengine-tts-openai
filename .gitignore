@@ -1,0 +1,22 @@
+# Environment
+.env
+*.pyc
+__pycache__/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Build
+*.egg-info/
+dist/
+build/
+
+# Output
+*.mp3
+*.wav
+*.pcm
+*.ogg
